@@ -1,6 +1,4 @@
-/*
-  입체배너 다리부분만 골라내기 위해 만든 마스크 이미지
-*/
+/* 배너 앞쪽의 다리 레이어를 마우스 위치에 따라 움직인다. */
 
 document.querySelectorAll("[data-depth-banner]").forEach((banner) => {
   const foreground = banner.querySelector(".db-fg");

@@ -6,7 +6,7 @@
   position: relative;
   aspect-ratio: 1376 / 768;
   overflow: hidden;
-  background: #f4ece8;
+  background: var(--accent-soft);
 }
 
 .depth-banner > svg {
@@ -63,7 +63,7 @@
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: 14px;
-  background: #f6eeea;
+  background: var(--accent-soft);
 }
 
 .co-photo svg {

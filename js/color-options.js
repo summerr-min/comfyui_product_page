@@ -27,7 +27,7 @@ document.querySelectorAll("[data-color-option]").forEach((box) => {
     });
   });
 
-  // 캡처할 색상을 주소의 c 값으로 고정할 수 있다. 예: ?c=2
+  // 캡처할 색상 고정: ?c=2
   const query = new URLSearchParams(location.search);
   const capturedColor = query.get("c");
 
